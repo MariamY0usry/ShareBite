@@ -1,0 +1,47 @@
+
+[
+    {
+        "id": 1,
+        "donorName": "Sunrise Bakery",
+        "foodName": "Fresh Bread",
+        "category": "Bakery",
+        "quantity": 20,
+        "location": "Cairo",
+        "phone": "01012345678",
+        "image": "images/bread.jpg",
+        "available": true
+    },
+    {
+        "id": 2,
+        "donorName": "Green Kitchen",
+        "foodName": "Chicken and Rice",
+        "category": "Meals",
+        "quantity": 15,
+        "location": "Giza",
+        "phone": "01112345678",
+        "image": "images/meals.jpg",
+        "available": true
+    },
+    {
+        "id": 3,
+        "donorName": "Fresh Market",
+        "foodName": "Fresh Fruits",
+        "category": "Fruits",
+        "quantity": 10,
+        "location": "Cairo",
+        "phone": "01212345678",
+        "image": "images/fruits.jpg",
+        "available": true
+    },
+    {
+        "id": 4,
+        "donorName": "Green Farm",
+        "foodName": "Fresh Vegetables",
+        "category": "Vegetables",
+        "quantity": 25,
+        "location": "Alexandria",
+        "phone": "01512345678",
+        "image": "images/vegetables.jpg",
+        "available": true
+    }
+]
