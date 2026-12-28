@@ -37,15 +37,11 @@ const slides = [
 // =====================================
 
 const slideTitle = document.getElementById('slide-title');
-
 const slideText = document.getElementById('slide-text');
-
 const slideNote = document.getElementById('slide-note');
-
 const slideImage = document.getElementById('slide-image');
 
 const nextButton = document.getElementById('next-slide');
-
 const prevButton = document.getElementById('prev-slide');
 
 const dotsContainer = document.getElementById('slider-dots');
@@ -56,7 +52,6 @@ const dotsContainer = document.getElementById('slider-dots');
 // =====================================
 
 let currentSlide = 0;
-
 let sliderTimer;
 
 
@@ -66,7 +61,6 @@ let sliderTimer;
 
 function showSlide(index) {
 
-    // Get current slide object
     const current = slides[index];
 
     // Update title
@@ -74,7 +68,9 @@ function showSlide(index) {
 
     slideTitle.innerHTML = '';
 
-    slideTitle.append(document.createTextNode(titleLines[0]));
+    slideTitle.append(
+        document.createTextNode(titleLines[0])
+    );
 
     const highlight = document.createElement('span');
 
@@ -113,7 +109,10 @@ function createDots() {
 
         dot.classList.add('dot');
 
-        dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+        dot.setAttribute(
+            'aria-label',
+            `Go to slide ${index + 1}`
+        );
 
         dot.addEventListener('click', () => {
 
@@ -161,9 +160,7 @@ function nextSlide() {
     currentSlide++;
 
     if (currentSlide >= slides.length) {
-
         currentSlide = 0;
-
     }
 
     showSlide(currentSlide);
@@ -180,9 +177,7 @@ function previousSlide() {
     currentSlide--;
 
     if (currentSlide < 0) {
-
         currentSlide = slides.length - 1;
-
     }
 
     showSlide(currentSlide);
@@ -230,7 +225,6 @@ nextButton.addEventListener('click', () => {
 
 });
 
-
 prevButton.addEventListener('click', () => {
 
     previousSlide();
@@ -250,14 +244,23 @@ showSlide(currentSlide);
 
 startSlider();
 
-const navbar = document.querySelector(".navbar");
 
-window.addEventListener("scroll", function () {
+// =====================================
+// 13. NAVBAR SCROLL EFFECT
+// =====================================
 
-    if (window.scrollY > 50) {
-        navbar.classList.add("scrolled");
-    } else {
-        navbar.classList.remove("scrolled");
-    }
+const navbar = document.querySelector('.navbar');
 
-});
+if (navbar) {
+
+    window.addEventListener('scroll', function () {
+
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+
+    });
+
+}
