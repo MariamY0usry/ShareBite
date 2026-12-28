@@ -1,0 +1,100 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <title>ShareBite - Donate Food</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <a class="logo" href="index.html">ShareBite<span>.</span></a>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="donations.html">Donations</a>
+            <a href="requests.html">My Requests</a>
+            <a href="about.html">About Us</a>
+            <a class="nav-btn" href="donate.html">Donate Food</a>
+        </div>
+    </div>
+
+    <div class="page-title">
+
+        <p class="small-title">GIVE FOOD. GIVE HOPE.</p>
+
+        <h1>Donate Food</h1>
+
+        <p>Your extra food can make a difference.</p>
+
+    </div>
+
+    <div class="form-container">
+
+        <h2>Donation Details</h2>
+
+        <p class="section-description">
+            Fill in the information about your food donation.
+        </p>
+
+        <form id="donationForm" onsubmit="return addDonation()">
+
+            <label for="donorName">Restaurant / Organization Name</label>
+
+            <input type="text" id="donorName"
+                   placeholder="Enter organization name">
+
+            <label for="foodName">Food Name</label>
+
+            <input type="text" id="foodName"
+                   placeholder="Example: Fresh Bread">
+
+            <label for="category">Food Category</label>
+
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="Meals">Meals</option>
+                <option value="Bakery">Bakery</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Vegetables">Vegetables</option>
+            </select>
+
+            <label for="quantity">Quantity (Portions)</label>
+
+            <input type="text" id="quantity"
+                   placeholder="Example: 20">
+
+            <label for="location">Location</label>
+
+            <input type="text" id="location"
+                   placeholder="Example: Cairo">
+
+            <label for="phone">Phone Number</label>
+
+            <input type="text" id="phone"
+                   placeholder="01XXXXXXXXX">
+
+            <div class="form-note">
+                Please make sure all donated food is safe
+                and suitable for consumption.
+            </div>
+
+            <p id="message"></p>
+
+            <button type="submit">Submit Donation</button>
+
+        </form>
+
+    </div>
+
+    <div class="footer">
+        <h3>ShareBite.</h3>
+        <p>Share Food. Reduce Waste. Spread Kindness.</p>
+        <p>ShareBite &copy; 2026 - All Rights Reserved.</p>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+
+</body>
+</html>
