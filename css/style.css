@@ -1,0 +1,783 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF8F0;
+    color: #1D3026;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* =========================
+   ANNOUNCEMENT BAR
+========================= */
+
+.announcement {
+    background-color: #204D38;
+    color: white;
+    min-height: 34px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    font-size: 11px;
+}
+
+.announcement span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #C4D4C2;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    min-height: 105px;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-decoration: none;
+    color: #1D3026;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    background-color: #204D38;
+    color: white;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.logo-dot {
+    color: #E99B59;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a,
+.login-link {
+    text-decoration: none;
+    color: #626B62;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.login-link:hover {
+    color: #204D38;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.get-involved {
+    background-color: #204D38;
+    color: white;
+
+    text-decoration: none;
+    padding: 15px 22px;
+    border-radius: 10px;
+
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.get-involved:hover {
+    background-color: #163B2A;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    max-width: 1250px;
+    margin: 65px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* HERO CONTENT */
+
+.hero-badge {
+    display: inline-block;
+
+    background-color: #E5EEDB;
+    color: #315D3D;
+
+    padding: 10px 16px;
+    border-radius: 30px;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 30px;
+}
+
+.hero-badge span {
+    margin-right: 7px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(45px, 5vw, 72px);
+    line-height: 1.15;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #315D43;
+    font-style: italic;
+}
+
+.hero-description {
+    color: #74796F;
+    font-size: 14px;
+    line-height: 1.9;
+
+    max-width: 440px;
+    margin-bottom: 30px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 15px 20px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #204D38;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #163B2A;
+}
+
+.secondary-btn {
+    border: 1px solid #D6D9CD;
+    color: #204D38;
+}
+
+.secondary-btn:hover {
+    background-color: #E5EEDB;
+}
+
+/* HERO NOTE */
+
+.hero-note {
+    margin-top: 35px;
+    color: #777F72;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image > img {
+    width: 100%;
+    height: 495px;
+
+    object-fit: cover;
+    border-radius: 150px 15px 15px 15px;
+
+    display: block;
+}
+
+.image-label {
+    position: absolute;
+    top: 30px;
+    left: 25px;
+
+    background-color: white;
+    padding: 13px 18px;
+    border-radius: 30px;
+
+    font-size: 11px;
+}
+
+.image-floating-card {
+    position: absolute;
+    bottom: -30px;
+    left: -35px;
+
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.floating-icon {
+    background-color: #E5EEDB;
+    color: #204D38;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+}
+
+.image-floating-card strong {
+    font-size: 12px;
+}
+
+.image-floating-card p {
+    color: #888;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero-image > img {
+        height: 400px;
+    }
+
+    .image-floating-card {
+        left: -10px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .announcement span {
+        display: none;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        margin-top: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-image > img {
+        height: 350px;
+        border-radius: 90px 15px 15px 15px;
+    }
+
+    .image-floating-card {
+        left: 10px;
+        bottom: -20px;
+    }
+
+}
+
+/* =========================
+   SLIDER CONTROLS
+========================= */
+
+.slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.slider-controls button {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #D6D9CD;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #204D38;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.slider-controls button:hover {
+    background-color: #204D38;
+    color: white;
+}
+
+.slider-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.slider-dots .dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: none;
+    background-color: #C8CEC3;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.slider-dots .dot.active {
+    width: 24px;
+    background-color: #204D38;
+    border-radius: 10px;
+}
+
+/* =========================
+   ABOUT US SECTION
+========================= */
+
+.about-section {
+    max-width: 1250px;
+    margin: 140px auto 100px;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+/* About Image */
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+
+    border-radius: 15px 130px 15px 15px;
+    display: block;
+}
+
+.about-image-badge {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+
+    background-color: white;
+    color: #204D38;
+
+    padding: 15px 22px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.about-image-badge span {
+    color: #E99B59;
+    margin-right: 8px;
+}
+
+/* About Content */
+
+.section-label {
+    color: #66815E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4vw, 55px);
+    line-height: 1.2;
+
+    margin: 22px 0;
+}
+
+.about-content h2 span {
+    display: block;
+    color: #315D43;
+    font-style: italic;
+}
+
+.about-description {
+    color: #74796F;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* Features */
+
+.about-features {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.feature-icon {
+    background-color: #E5EEDB;
+
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    font-size: 19px;
+}
+
+.about-feature h3 {
+    color: #204D38;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.about-feature p {
+    color: #858A80;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* About Button */
+
+.about-btn {
+    display: inline-block;
+
+    background-color: #204D38;
+    color: white;
+
+    text-decoration: none;
+    padding: 15px 22px;
+
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: #163B2A;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-top: 100px;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+}
+
+/* =========================
+   HOW IT WORKS SECTION
+========================= */
+
+.how-section {
+    background-color: #F0F2E8;
+    padding: 100px 20px;
+    margin-top: 100px;
+}
+
+/* Section Header */
+
+.how-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 55px;
+}
+
+.how-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.how-header h2 span {
+    color: #315D43;
+    font-style: italic;
+}
+
+.how-header > p {
+    color: #74796F;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Steps Container */
+
+.steps-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Step Cards */
+
+.step-card {
+    background-color: #FAF8F0;
+    padding: 35px 30px;
+    border-radius: 14px;
+
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(32, 77, 56, 0.08);
+}
+
+.step-number {
+    color: #A5B49B;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.step-icon {
+    width: 60px;
+    height: 60px;
+
+    background-color: #E5EEDB;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.step-card h3 {
+    color: #204D38;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.step-card p {
+    color: #777F72;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Bottom CTA */
+
+.how-bottom {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.how-bottom p {
+    color: #204D38;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.how-btn {
+    display: inline-block;
+
+    background-color: #204D38;
+    color: white;
+
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.how-btn:hover {
+    background-color: #163B2A;
+}
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .steps-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .how-section {
+        padding: 70px 20px;
+    }
+
+    .how-header h2 {
+        font-size: 40px;
+    }
+
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Navbar Design */
+.navbar {
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+
+    width: 92%;
+    max-width: 1250px;
+    margin: 12px auto;
+
+    padding: 12px 25px;
+    min-height: 65px;
+
+    border-radius: 18px;
+    background-color: #FAF8F0;
+
+    transition: all 0.3s ease;
+}
+
+/* Navbar after scrolling */
+.navbar.scrolled {
+    background-color: #204D38;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover */
+.navbar a {
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #E99B59;
+}
+
+.navbar.scrolled a {
+    color: white;
+}
+
+.navbar.scrolled a:hover {
+    color: #E99B59;
+}

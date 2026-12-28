@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | ShareBite</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">🌿 ShareBite.</a>
+
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </nav>
+
+    <main class="auth-container">
+
+        <section class="auth-image">
+            <div class="image-content">
+                <span>SHARE MORE, WASTE LESS</span>
+                <h1>Small actions.<br>Big impact.</h1>
+                <p>
+                    Join ShareBite and help turn surplus food
+                    into meaningful meals for communities.
+                </p>
+            </div>
+        </section>
+
+        <section class="auth-form-section">
+
+            <div class="form-wrapper">
+
+                <p class="form-label">GET STARTED</p>
+
+                <h2>Create your account</h2>
+
+                <p class="form-description">
+                    Join our community and make a difference.
+                </p>
+
+                <form id="register-form">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            placeholder="example@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accountType">Account Type</label>
+
+                        <select id="accountType" required>
+                            <option value="">Select account type</option>
+                            <option value="donor">Food Donor</option>
+                            <option value="charity">Charitable Organization</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+                        <input
+                            type="password"
+                            id="registerPassword"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            minlength="6"
+                            required
+                        >
+                    </div>
+
+                    <p id="register-message" class="message"></p>
+
+                    <button type="submit" class="submit-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="switch-form">
+                    Already have an account?
+                    <a href="login.html">Log in</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
